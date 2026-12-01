@@ -1,6 +1,6 @@
 cask "dlm-app" do
-  version "0.5.2"
-  sha256 "6629d5f28b7419a84b1dc32e18db589aa1960e3081c7837be12f30805f4e6bfd"
+  version "0.6.0"
+  sha256 "a8de48882803f0e76c82f58f137528ef3aef3d975f776bfffd1aa5ec343f17d8"
 
   url "https://github.com/sabadia/dlm-app/releases/download/v#{version}/DLM_#{version}.dmg"
   name "DLM"
